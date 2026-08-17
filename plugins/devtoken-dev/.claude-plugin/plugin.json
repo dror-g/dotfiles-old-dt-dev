@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "devtoken-dev",
+  "displayName": "DevToken (developer)",
+  "description": "Answer DevToken tasks from inside Claude Code \u2014 see work assigned to you, claim it, solve and test it with your normal tools, and submit the result. Routed privately through DevToken's developer MCP server.",
+  "author": {
+    "name": "DevToken Team"
+  },
+  "keywords": [
+    "mcp",
+    "developer",
+    "human-in-the-loop",
+    "code-review",
+    "devtoken"
+  ],
+  "userConfig": {
+    "developer_token": {
+      "type": "string",
+      "title": "DevToken developer token",
+      "description": "Your personal developer token (the DevToken host gives you one). Identifies you when you claim and answer tasks.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

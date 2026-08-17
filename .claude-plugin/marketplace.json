@@ -1,0 +1,14 @@
+{
+  "name": "devtoken-dev-alpha",
+  "owner": {
+    "name": "DevToken Team"
+  },
+  "description": "Internal alpha catalog for the DevToken developer (answering) connector \u2014 share only with people who answer tasks.",
+  "plugins": [
+    {
+      "name": "devtoken-dev",
+      "source": "./plugins/devtoken-dev",
+      "description": "Answer DevToken tasks from inside Claude Code: see work assigned to you, claim it, build and test a solution with your normal tools, and submit it."
+    }
+  ]
+}
