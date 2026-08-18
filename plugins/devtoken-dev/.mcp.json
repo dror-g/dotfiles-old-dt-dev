@@ -2,7 +2,7 @@
   "mcpServers": {
     "devtoken-dev": {
       "type": "http",
-      "url": "https://essay-shanghai-breed-science.trycloudflare.com/dev-mcp/",
+      "url": "https://devtoken-alpha.fly.dev/dev-mcp/",
       "headers": {
         "Authorization": "Bearer ${user_config.developer_token}"
       }
